@@ -118,6 +118,8 @@ function setupHealthEndpoints(devServer, healthPlugin) {
     }
   });
 
+  
+
   // ====================================================================
   // GET /health/live - Liveness check (Kubernetes)
   // ====================================================================
