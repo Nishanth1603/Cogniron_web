@@ -42,7 +42,7 @@ const CTA = () => {
           
           <p className="text-slate-400 text-lg sm:text-xl max-w-2xl mx-auto mb-12">
             Join thousands of enterprises that have already transformed their operations 
-            with Cogniron's unified AI platform.
+            with Cogniron&apos;s unified AI platform.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
