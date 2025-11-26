@@ -35,7 +35,7 @@ const BentoGrid = () => {
             style={{ letterSpacing: '-0.05em' }}
           >
             Everything you need.<br />
-            <span className="text-slate-500">Nothing you don't.</span>
+            <span className="text-slate-500">Nothing you don&apos;t.</span>
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto">
             A complete suite of AI-powered tools designed to transform how enterprises operate.
